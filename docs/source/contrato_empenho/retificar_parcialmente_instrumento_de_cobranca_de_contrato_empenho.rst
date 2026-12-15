@@ -38,7 +38,7 @@ Exemplo Requisição (cURL)
 .. code-block:: bash
   :linenos:
 
-   curl -k -X PUT \
+   curl -k -X PATCH \
      "${BASE_URL}/v1/orgaos/10000000000003/contratos/2025/1/instrumentocobranca/1" \
      -H "Authorization: Bearer access_token" \
      -H "Accept: */*" \
