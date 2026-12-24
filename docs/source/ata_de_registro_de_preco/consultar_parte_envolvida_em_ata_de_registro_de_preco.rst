@@ -218,6 +218,7 @@ Dados de retorno
      - :destaque-lilas-claro:`Nome da unidade compradora sucedida`
    * - :destaque-lilas-claro:`6.3`
 
+
 Códigos de Retorno
 ~~~~~~~~~~~~~~~~~~
 
