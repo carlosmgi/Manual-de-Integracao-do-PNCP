@@ -6,7 +6,7 @@ O Histórico de Versões do Manual de Integração do PNCP tem como objetivo reg
 Versão: 2.7 (atual)
 -------------------
 
-Data: 31/08/2026
+Data: 23/12/2026
 
 .. Attention::
 
@@ -37,6 +37,17 @@ Data: 31/08/2026
 
 .. note::
 
+   A implementação contempla um conjunto de novas funcionalidades destinadas a permitir a alteração do CNPJ associado à chave de negócio das publicações no Portal Nacional de Contratações Públicas (PNCP), em decorrência de processos de sucessão de órgãos ou entidades, assegurando a preservação da integridade, da rastreabilidade e da vinculação dos dados e documentos relacionados às publicações.
+
+   As funcionalidades e adequações previstas compreendem:
+
+   Alteração da chave de negócio das publicações
+   ---------------------------------------------
+
+   Implementação de mecanismo que permita a alteração do CNPJ que compõe a chave de negócio das publicações dos seguintes tipos:
+      - Contratação;
+      - Ata de Registro de Preços (ARP); e
+      - Contratos e Empenhos.
 
 
 Versão: 2.6
