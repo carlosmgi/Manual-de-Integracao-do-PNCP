@@ -33,4 +33,5 @@ Os Serviços de Contratação têm como objetivo gerenciar o ciclo de vida dos p
    excluir_fonte_orcamentaria_da_contrataca
    consultar_fonte_orcamentaria_da_contratacao
    consultar_todas_as_fontes_orcamentarias_da_contratacao
+   alterar_numero_de_controle_de_contratacao_e_atas
 
