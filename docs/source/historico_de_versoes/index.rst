@@ -26,10 +26,10 @@ Data: 31/08/2026
      - cnpj
      - Texto
      - CNPJ do órgão do contrato/empenho
-   * - :destaque-verde-claro:`2`
-     - :destaque-verde-claro:`ano`
-     - :destaque-verde-claro:`Inteiro`
-     - :destaque-verde-claro:`Ano do contrato/empenho`
+   * - :destaque-amarelo-claro:`2`
+     - :destaque-amarelo-claro:`ano`
+     - :destaque-amarelo-claro:`Inteiro`
+     - :destaque-amarelo-claro:`Ano do contrato/empenho`
    * - 3
      - sequencialContrato
      - Inteiro
