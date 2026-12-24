@@ -249,3 +249,30 @@ Dados de retorno
      - :destaque-lilas-claro:`codigoIbgeMunicipio`
      - :destaque-lilas-claro:`String`
      - :destaque-lilas-claro:`Código Ibge do Municipio da unidade compradora sucedida`	 	 
+
+
+Códigos de Retorno
+~~~~~~~~~~~~~~~~~~
+
+.. list-table::
+   :width: 100%
+   :widths: 10 25 25
+   :header-rows: 1
+
+   * - Código HTTP
+     - Mensagem
+     - Tipo
+
+   * - :destaque-lilas-claro:`200`
+     - :destaque-lilas-claro:`Ok`
+     - :destaque-lilas-claro:`Sucesso`
+   * - :destaque-lilas-claro:`400`
+     - :destaque-lilas-claro:`BadRequest`
+     - :destaque-lilas-claro:`Erro`
+   * - :destaque-lilas-claro:`422`
+     - :destaque-lilas-claro:`Unprocessable Entity`
+     - :destaque-lilas-claro:`Erro`
+   * - :destaque-lilas-claro:`500`
+     - :destaque-lilas-claro:`Internal Server Error`
+     - :destaque-lilas-claro:`Erro`
+
