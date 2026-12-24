@@ -56,11 +56,18 @@ Data: 23/12/2026
 
 `Consultar Atas de Registro de preço por Compra  <../ata_de_registro_de_preco/consultar_atas_de_registro_de_preco_por_compra.html>`_
 
+`Consultar Parte Envolvida em Ata de Registro de Preço  <../ata_de_registro_de_preco/consultar_parte_envolvida_em_ata_de_registro_de_preco.html>`_
+
+`Consultar Partes Envolvidas em Ata de Registro de Preço  <../ata_de_registro_de_preco/consultar_partes_envolvidas_em_ata_de_registro_de_preco.html>`_
+
 `Consultar Contratos de Ata de Registro de Preço  <../ata_de_registro_de_preco/consultar_contratos_de_ata_de_registro_de_preco.html>`_
 
 `Consultar Contrato/Empenho  <../contrato_empenho/consultar_contrato_ou_empenho.html>`_
 
 `Consultar Contratos/Empenhos de uma Contratação  <../contrato_empenho/consultar_contratos_ou_empenhos_de_uma_contratacao.html>`_
+
+
+
 
 
 Versão: 2.6
