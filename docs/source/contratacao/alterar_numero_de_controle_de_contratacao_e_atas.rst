@@ -54,7 +54,6 @@ Dados de Entrada
 .. list-table::
    :widths: 5 25 10 10 55
    :header-rows: 1
-   :class: quebra-linha-dois-ultima
 
    * - Id
      - Campo
@@ -77,7 +76,9 @@ Dados de Entrada
      - :destaque-amarelo-claro:`Sim`
      - :destaque-amarelo-claro:`Motivo/justificativa para a retificação do CNPJ da contratação.`
 
-  Códigos de Retorno
+	 
+
+Códigos de Retorno
 ~~~~~~~~~~~~~~~~~~
 
 .. list-table::
