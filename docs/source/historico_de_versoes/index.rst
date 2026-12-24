@@ -50,6 +50,8 @@ Data: 23/12/2026
 
 `Alterar Número de Controle do Contrato/Empenho  <../contrato_empenho/alterar_numero_de_controle_de_contrato_empenho.html>`_
 
+`Retificar Parcialmente Parte Envolvida em Ata de Registro de Preço  <../ata_de_registro_de_preco/retificar_parcialmente_parte_envolvida_em_ata_de_registro_de_preco.html>`_
+
 `Consultar Ata de Registro de Preço  <../ata_de_registro_de_preco/consultar_ata_de_registro_de_preco.html>`_
 
 `Consultar Atas de Registro de preço por Compra  <../ata_de_registro_de_preco/consultar_atas_de_registro_de_preco_por_compra.html>`_
