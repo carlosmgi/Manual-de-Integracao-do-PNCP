@@ -242,7 +242,7 @@ Dados de retorno
      - :destaque-lilas-claro:`String`
      - :destaque-lilas-claro:`Unidade Federativa da unidade compradora sucedida`	 
    * - :destaque-lilas-claro:`25.3.2`
-     - :destaque-lilas-claro:`uf`
+     - :destaque-lilas-claro:`nomeUnidade`
      - :destaque-lilas-claro:`String`
      - :destaque-lilas-claro:`Municipio da unidade compradora sucedida`	 
    * - :destaque-lilas-claro:`25.3.3`
