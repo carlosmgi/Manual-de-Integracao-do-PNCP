@@ -214,7 +214,7 @@ Dados de retorno
    * - :destaque-lilas-claro:`1.23.4`
      - :destaque-lilas-claro:`nome`
      - :destaque-lilas-claro:`String`
-     - :destaque-lilas-claro:`Razão socoal do órgão sucedido`	 
+     - :destaque-lilas-claro:`Razão social do órgão sucedido`	 
    * - :destaque-lilas-claro:`1.24`
      - :destaque-lilas-claro:`sequencialAtaSucedido`
      - :destaque-lilas-claro:`Inteiro`
