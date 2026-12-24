@@ -96,6 +96,7 @@ Dados de entrada
      - :destaque-amarelo-claro:`Sim`
      - :destaque-amarelo-claro:`Código do tipo da parte envolvida`
 
+
 Dados de retorno
 ~~~~~~~~~~~~~~~~
 
@@ -103,7 +104,6 @@ Dados de retorno
    :width: 100%
    :widths: 5 10 15 55
    :header-rows: 1
-   :class: quebra-linha-ultima-coluna
 
    * - Id
      - Campo
@@ -216,7 +216,7 @@ Dados de retorno
      - :destaque-lilas-claro:`nomeUnidade`
      - :destaque-lilas-claro:`String`
      - :destaque-lilas-claro:`Nome da unidade compradora sucedida`
-   * - :destaque-lilas-claro:`6.3`
+
 
 
 Códigos de Retorno
