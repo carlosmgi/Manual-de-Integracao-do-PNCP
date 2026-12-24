@@ -30,3 +30,4 @@ Os Serviços de Contratos, Empenhos e Termos têm como objetivo centralizar o ac
    termo_de_contrato/consultar_todos_os_termos_de_um_contrato
    termo_de_contrato/inserir_documento_a_um_termo_de_contrato
    termo_de_contrato/consultar_documento_de_um_termo_de_contrato
+   alterar_numero_de_controle_de_contrato_empenho
