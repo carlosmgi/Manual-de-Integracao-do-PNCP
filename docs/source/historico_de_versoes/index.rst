@@ -50,11 +50,11 @@ Data: 23/12/2026
 
 `Alterar Número de Controle do Contrato/Empenho  <../contrato_empenho/alterar_numero_de_controle_de_contrato_empenho.html>`_
 
-`Alterar Número de Controle do Contrato/Empenho  <../ata_de_registro_de_preco/consultar_ata_de_registro_de_preco.html>`_
+`Consultar Ata de Registro de Preço  <../ata_de_registro_de_preco/consultar_ata_de_registro_de_preco.html>`_
 
-`Alterar Número de Controle do Contrato/Empenho  <../ata_de_registro_de_preco/consultar_atas_de_registro_de_preco_por_compra.html>`_
+`Consultar Atas de Registro de preço por Compra  <../ata_de_registro_de_preco/consultar_atas_de_registro_de_preco_por_compra.html>`_
 
-`Alterar Número de Controle do Contrato/Empenho  <../ata_de_registro_de_preco/consultar_contratos_de_ata_de_registro_de_preco.html>`_
+`Consultar Contratos de Ata de Registro de Preço  <../ata_de_registro_de_preco/consultar_contratos_de_ata_de_registro_de_preco.html>`_
 
 
 
