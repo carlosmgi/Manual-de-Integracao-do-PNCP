@@ -254,6 +254,67 @@ Dados de retorno
      - :destaque-amarelo-claro:`Booleano`
      - :destaque-amarelo-claro:`Indica se o retorno está vazio`
 
+   * - :destaque-lilas-claro:`9`
+     - :destaque-lilas-claro:`orgaoEntidadeSucedido`
+     - 
+     - 	 
+   * - :destaque-lilas-claro:`9.1`
+     - :destaque-lilas-claro:`cnpj`
+     - :destaque-lilas-claro:`String`
+     - :destaque-lilas-claro:`CNPJ do órgão sucedido`
+   * - :destaque-lilas-claro:`9.2`
+     - :destaque-lilas-claro:`esferaId`
+     - :destaque-lilas-claro:`String`
+     - :destaque-lilas-claro:`Esfera do órgão sucedido`
+   * - :destaque-lilas-claro:`9.3`
+     - :destaque-lilas-claro:`poderId`
+     - :destaque-lilas-claro:`String`
+     - :destaque-lilas-claro:`Poder do órgão sucedido`	
+   * - :destaque-lilas-claro:`9.4`
+     - :destaque-lilas-claro:`nome`
+     - :destaque-lilas-claro:`String`
+     - :destaque-lilas-claro:`Razão socoal do órgão sucedido`		 
+   * - :destaque-lilas-claro:`10`
+     - :destaque-lilas-claro:`unidadeOrgaoSucedido`
+     - 
+     - 	 
+   * - :destaque-lilas-claro:`10.1`
+     - :destaque-lilas-claro:`codigo`
+     - :destaque-lilas-claro:`String`
+     - :destaque-lilas-claro:`Código da unidade compradora sucedida`
+   * - :destaque-lilas-claro:`10.2`
+     - :destaque-lilas-claro:`nomeUnidade`
+     - :destaque-lilas-claro:`String`
+     - :destaque-lilas-claro:`Nome da unidade compradora sucedida`
+   * - :destaque-lilas-claro:`10.3`
+     - :destaque-lilas-claro:`localidade`
+     - 
+     - 	
+   * - :destaque-lilas-claro:`10.3.1`
+     - :destaque-lilas-claro:`uf`
+     - :destaque-lilas-claro:`String`
+     - :destaque-lilas-claro:`Unidade Federativa da unidade compradora sucedida`	 
+   * - :destaque-lilas-claro:`10.3.2`
+     - :destaque-lilas-claro:`nomeUnidade`
+     - :destaque-lilas-claro:`String`
+     - :destaque-lilas-claro:`Municipio da unidade compradora sucedida`	 
+   * - :destaque-lilas-claro:`10.3.3`
+     - :destaque-lilas-claro:`codigoIbgeMunicipio`
+     - :destaque-lilas-claro:`String`
+     - :destaque-lilas-claro:`Código Ibge do Municipio da unidade compradora sucedida`
+   * - :destaque-lilas-claro:`11`
+     - :destaque-lilas-claro:`anoContratoSucedido`
+     - :destaque-lilas-claro:`Inteiro`
+     - :destaque-lilas-claro:`Ano do contrato sucedido`	
+   * - :destaque-lilas-claro:`12`
+     - :destaque-lilas-claro:`sequencialContratoSucedido`
+     - :destaque-lilas-claro:`Inteiro`
+     - :destaque-lilas-claro:`Sequencial do contrato sucedido`	
+   * - :destaque-lilas-claro:`13`
+     - :destaque-lilas-claro:`numeroControleSucedido`
+     - :destaque-lilas-claro:`String`
+     - :destaque-lilas-claro:`Número do Contrato sucedido`		 
+
 Códigos de Retorno
 ~~~~~~~~~~~~~~~~~~
 
