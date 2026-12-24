@@ -37,7 +37,7 @@ Enviando como arquivo:
 
 .. code-block:: bash
   :linenos:
-  :emphasize-lines: 1-8
+  :emphasize-lines: 1-5
 
 	curl -k -X PATCH \
 	  --header "Authorization: Bearer access_token" \
