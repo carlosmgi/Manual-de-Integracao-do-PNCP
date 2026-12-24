@@ -74,7 +74,7 @@ Dados de Entrada
      - :destaque-amarelo-claro:`justificativa`
      - :destaque-amarelo-claro:`Texto (255)`
      - :destaque-amarelo-claro:`Sim`
-     - :destaque-amarelo-claro:`Motivo/justificativa para a retificação do CNPJ da contratação.`
+     - :destaque-amarelo-claro:`Motivo/justificativa para a alteração do número de controle da Contratação e Ata`
 
 	 
 
