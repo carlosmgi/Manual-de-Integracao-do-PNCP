@@ -318,6 +318,63 @@ Dados de Retorno
      - :destaque:`emendaParlamentar`
      - :destaque:`Boleano`
      - :destaque:`Indicador de Emenda Parlamentar (False-Não / True-Sim)`
+   * - :destaque-lilas-claro:`40`
+     - :destaque-lilas-claro:`orgaoSucedido`
+     - 
+     - 	 
+   * - :destaque-lilas-claro:`40.1`
+     - :destaque-lilas-claro:`cnpj`
+     - :destaque-lilas-claro:`String`
+     - :destaque-lilas-claro:`CNPJ do órgão sucedido`
+   * - :destaque-lilas-claro:`40.2`
+     - :destaque-lilas-claro:`esferaId`
+     - :destaque-lilas-claro:`String`
+     - :destaque-lilas-claro:`Esfera do órgão sucedido`
+   * - :destaque-lilas-claro:`40.3`
+     - :destaque-lilas-claro:`poderId`
+     - :destaque-lilas-claro:`String`
+     - :destaque-lilas-claro:`Poder do órgão sucedido`	
+   * - :destaque-lilas-claro:`40.4`
+     - :destaque-lilas-claro:`nome`
+     - :destaque-lilas-claro:`String`
+     - :destaque-lilas-claro:`Razão social do órgão sucedido`	
+   * - :destaque-lilas-claro:`41`
+     - :destaque-lilas-claro:`unidadeOrgaoSucedido`
+     - 
+     - 	 
+   * - :destaque-lilas-claro:`41.1`
+     - :destaque-lilas-claro:`codigo`
+     - :destaque-lilas-claro:`String`
+     - :destaque-lilas-claro:`Código da unidade compradora sucedida`
+   * - :destaque-lilas-claro:`41.2`
+     - :destaque-lilas-claro:`nomeUnidade`
+     - :destaque-lilas-claro:`String`
+     - :destaque-lilas-claro:`Nome da unidade compradora sucedida`
+   * - :destaque-lilas-claro:`41.3`
+     - :destaque-lilas-claro:`localidade`
+     - 
+     - 	
+   * - :destaque-lilas-claro:`41.3.1`
+     - :destaque-lilas-claro:`uf`
+     - :destaque-lilas-claro:`String`
+     - :destaque-lilas-claro:`Unidade Federativa da unidade compradora sucedida`	 
+   * - :destaque-lilas-claro:`41.3.2`
+     - :destaque-lilas-claro:`nomeUnidade`
+     - :destaque-lilas-claro:`String`
+     - :destaque-lilas-claro:`Municipio da unidade compradora sucedida`	 
+   * - :destaque-lilas-claro:`41.3.3`
+     - :destaque-lilas-claro:`codigoIbgeMunicipio`
+     - :destaque-lilas-claro:`String`
+     - :destaque-lilas-claro:`Código Ibge do Municipio da unidade compradora sucedida`
+   * - :destaque-lilas-claro:`42`
+     - :destaque-lilas-claro:`anoCompraSucedido`
+     - :destaque-lilas-claro:`Inteiro`
+     - :destaque-lilas-claro:`Ano da compra sucedida`
+   * - :destaque-lilas-claro:`43`
+     - :destaque-lilas-claro:`sequencialCompraSucedido`
+     - :destaque-lilas-claro:`Inteiro`
+     - :destaque-lilas-claro:`Sequencial da compra sucedida`
+
 
 Códigos de Retorno
 ~~~~~~~~~~~~~~~~~~
