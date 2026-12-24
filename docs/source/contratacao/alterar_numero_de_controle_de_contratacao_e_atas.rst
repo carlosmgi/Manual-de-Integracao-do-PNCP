@@ -52,7 +52,6 @@ Dados de Entrada
    Alimentar os parâmetros ``cnpj``, ``ano`` e ``sequencial`` na URL.
 
 .. list-table::
-   :width: 100%
    :widths: 5 25 10 10 55
    :header-rows: 1
    :class: quebra-linha-dois-ultima
@@ -62,17 +61,16 @@ Dados de Entrada
      - Tipo
      - Obrigatório
      - Descrição
-
    * - :destaque-amarelo-claro:`1`
      - :destaque-amarelo-claro:`cnpjOrgaoSucessor`
      - :destaque-amarelo-claro:`String`
      - :destaque-amarelo-claro:`Sim`
-     - :destaque-amarelo-claro:`Cnpj do órgão sucessor da contratação`
+     - :destaque-amarelo-claro:`CNPJ do órgão sucessor da contratação.`
    * - :destaque-amarelo-claro:`2`
      - :destaque-amarelo-claro:`codigoUnidadeSucessora`
      - :destaque-amarelo-claro:`String`
      - :destaque-amarelo-claro:`Sim`
-     - :destaque-amarelo-claro:`Código da unidade compradora sucessora da contratação`
+     - :destaque-amarelo-claro:`Código da unidade compradora sucessora da contratação.`
    * - :destaque-amarelo-claro:`3`
      - :destaque-amarelo-claro:`justificativa`
      - :destaque-amarelo-claro:`Texto (255)`
