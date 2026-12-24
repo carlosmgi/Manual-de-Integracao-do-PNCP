@@ -10,7 +10,7 @@ Data: 23/12/2026
 
 .. Attention::
 
-   As alterações da versão 2.7 estão destacadas em amarelo-claro, conforme o exemplo a seguir:
+   As alterações da versão 2.7 estão destacadas em lilás-claro, conforme o exemplo a seguir:
 
 .. list-table::
    :width: 100%
@@ -26,10 +26,10 @@ Data: 23/12/2026
      - cnpj
      - Texto
      - CNPJ do órgão do contrato/empenho
-   * - :destaque-amarelo-claro:`2`
-     - :destaque-amarelo-claro:`ano`
-     - :destaque-amarelo-claro:`Inteiro`
-     - :destaque-amarelo-claro:`Ano do contrato/empenho`
+   * - :destaque-lilas-claro:`2`
+     - :destaque-lilas-claro:`ano`
+     - :destaque-lilas-claro:`Inteiro`
+     - :destaque-lilas-claro:`Ano do contrato/empenho`
    * - 3
      - sequencialContrato
      - Inteiro
