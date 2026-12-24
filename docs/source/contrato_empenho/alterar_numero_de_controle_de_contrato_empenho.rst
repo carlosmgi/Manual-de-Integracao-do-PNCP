@@ -60,21 +60,21 @@ Dados de Entrada
      - Tipo
      - Obrigatório
      - Descrição
-   * - :destaque-amarelo-claro:`1`
-     - :destaque-amarelo-claro:`cnpjSucessor`
-     - :destaque-amarelo-claro:`String`
-     - :destaque-amarelo-claro:`Sim`
-     - :destaque-amarelo-claro:`CNPJ do órgão sucessor do contrato/empenho.`
-   * - :destaque-amarelo-claro:`2`
-     - :destaque-amarelo-claro:`codigoUnidadeSucessora`
-     - :destaque-amarelo-claro:`String`
-     - :destaque-amarelo-claro:`Sim`
-     - :destaque-amarelo-claro:`Código da unidade executora sucessora do contrato/empenho.`
-   * - :destaque-amarelo-claro:`3`
-     - :destaque-amarelo-claro:`justificativa`
-     - :destaque-amarelo-claro:`Texto (255)`
-     - :destaque-amarelo-claro:`Sim`
-     - :destaque-amarelo-claro:`Motivo/justificativa para a alteração do número de controle do contrato/empenho`
+   * - :destaque-lilas-claro:`1`
+     - :destaque-lilas-claro:`cnpjSucessor`
+     - :destaque-lilas-claro:`String`
+     - :destaque-lilas-claro:`Sim`
+     - :destaque-lilas-claro:`CNPJ do órgão sucessor do contrato/empenho.`
+   * - :destaque-lilas-claro:`2`
+     - :destaque-lilas-claro:`codigoUnidadeSucessora`
+     - :destaque-lilas-claro:`String`
+     - :destaque-lilas-claro:`Sim`
+     - :destaque-lilas-claro:`Código da unidade executora sucessora do contrato/empenho.`
+   * - :destaque-lilas-claro:`3`
+     - :destaque-lilas-claro:`justificativa`
+     - :destaque-lilas-claro:`Texto (255)`
+     - :destaque-lilas-claro:`Sim`
+     - :destaque-lilas-claro:`Motivo/justificativa para a alteração do número de controle do contrato/empenho`
 
 	 
 
