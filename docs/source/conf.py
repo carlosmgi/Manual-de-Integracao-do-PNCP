@@ -8,6 +8,10 @@ def destaque_role(name, rawtext, text, lineno, inliner, options={}, content=[]):
     node = nodes.inline(text, text, classes=['linha-destaque'])
     return [node], []
 
+def destaque_lilas_claro_role(name, rawtext, text, lineno, inliner, options={}, content=[]):
+    node = nodes.inline(text, text, classes=['destaque-lilas-claro'])
+    return [node], []
+    
 def destaque_amarelo_claro_role(name, rawtext, text, lineno, inliner, options={}, content=[]):
     node = nodes.inline(text, text, classes=['destaque-amarelo-claro'])
     return [node], []
@@ -28,6 +32,7 @@ def destaque_azul_claro_role(name, rawtext, text, lineno, inliner, options={}, c
     node = nodes.inline(rawtext, text, classes=['destaque-azul-claro'])
     return [node], []
 
+roles.register_local_role('destaque-lilas-claro', destaque_lilas_claro_role)
 roles.register_local_role('destaque-amarelo', destaque_amarelo_role)
 roles.register_local_role('destaque', destaque_role)
 roles.register_local_role('destaque-azul-claro', destaque_azul_claro_role)
