@@ -147,7 +147,7 @@ Dados de Entrada
    * - 13
      - niFornecedor
      - Texto (30)
-     - Não
+     - Não (Obrigatório quando informados tipoPessoaFornecedor e nomeRazaoSocialFornecedor)
      - Número de identificação do fornecedor/arrematante (CNPJ, CPF ou estrangeiro)
    * - 14
      - tipoPessoaFornecedor
