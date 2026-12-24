@@ -1,7 +1,7 @@
 Alterar Número de Controle de Contratação e Atas
 ================================================
 
-  O serviço permite a atualização do CNPJ e da unidade da contratação em casos de sucessão do órgão/entidade, gerando um novo número de controle para a contratação e para as atas de registro de preços vinculadas. A operação deve manter a rastreabilidade dos identificadores anteriores e atualizar os relacionamentos e os índices de busca.
+  O serviço permite a atualização do CNPJ e da unidade da contratação em casos de sucessão do órgão/entidade, gerando um novo número de controle para a contratação e para as atas de registro de preços vinculadas. A operação mantém a rastreabilidade dos identificadores anteriores e atualizar os relacionamentos e os índices de busca.
 
 Detalhes da Requisição
 ~~~~~~~~~~~~~~~~~~~~~~
