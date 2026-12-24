@@ -58,6 +58,8 @@ Data: 23/12/2026
 
 `Consultar Contrato/Empenho  <../contrato_empenho/consultar_contrato_ou_empenho.html>`_
 
+`Consultar Contratos/Empenhos de uma Contratação  <../contrato_empenho/consultar_contratos_ou_empenhos_de_uma_contratacao.html>`_
+
 
 Versão: 2.6
 -------------------
