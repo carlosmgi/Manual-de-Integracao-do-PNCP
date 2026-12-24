@@ -1,7 +1,7 @@
 Alterar Número de Controle do Contrato/Empenho
 ================================================
 
-  O serviço permite a atualização do CNPJ do órgão/entidade e da unidade executora de contratos ou empenhos em casos de sucessão institucional, emitindo um novo número de controle PNCP. A operação deve manter a rastreabilidade do identificador anterior, o histórico e os vínculos com a contratação e a ata de registro de preços, além de reindexar o registro na busca.
+  O serviço permite a atualização do CNPJ do órgão/entidade e da unidade executora de contratos ou empenhos em casos de sucessão institucional, emitindo um novo número de controle PNCP. A operação mantém a rastreabilidade do identificador anterior, o histórico e os vínculos com a contratação e a ata de registro de preços, além de reindexar o registro na busca.
 
 Detalhes da Requisição
 ~~~~~~~~~~~~~~~~~~~~~~
