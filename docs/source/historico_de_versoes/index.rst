@@ -56,6 +56,7 @@ Data: 23/12/2026
 
 `Consultar Contratos de Ata de Registro de Preço  <../ata_de_registro_de_preco/consultar_contratos_de_ata_de_registro_de_preco.html>`_
 
+`Consultar Contrato/Empenho  <../contrato_empenho/consultar_contrato_ou_empenho.html>`_
 
 
 Versão: 2.6
