@@ -46,6 +46,9 @@ Data: 23/12/2026
    - Contratos e Empenhos.
 
 
+`Alterar Número de Controle de Contratação e Atas  <../contratacao/alterar_numero_de_controle_de_contratacao_e_atas.html>`_
+
+
 Versão: 2.6
 -------------------
 
