@@ -13,7 +13,7 @@ Detalhes da Requisição
 
    * - Endpoint
      - Método HTTP
-   * - /v1/orgaos/{cnpj}/irp 
+   * - /v1/orgaos/{cnpj}/compras/{ano}/{sequencial}/retificar-chave
      - PATCH
 	 
 
