@@ -216,6 +216,22 @@ Dados de retorno
      - :destaque-lilas-claro:`nomeUnidade`
      - :destaque-lilas-claro:`String`
      - :destaque-lilas-claro:`Nome da unidade compradora sucedida`
+   * - :destaque-lilas-claro:`6.3`
+     - :destaque-lilas-claro:`localidade`
+     - 
+     - 	
+   * - :destaque-lilas-claro:`6.3.1`
+     - :destaque-lilas-claro:`uf`
+     - :destaque-lilas-claro:`String`
+     - :destaque-lilas-claro:`Unidade Federativa da unidade compradora sucedida`	 
+   * - :destaque-lilas-claro:`6.3.2`
+     - :destaque-lilas-claro:`nomeUnidade`
+     - :destaque-lilas-claro:`String`
+     - :destaque-lilas-claro:`Municipio da unidade compradora sucedida`	 
+   * - :destaque-lilas-claro:`6.3.3`
+     - :destaque-lilas-claro:`codigoIbgeMunicipio`
+     - :destaque-lilas-claro:`String`
+     - :destaque-lilas-claro:`Código Ibge do Municipio da unidade compradora sucedida`	 	 
 
 
 
