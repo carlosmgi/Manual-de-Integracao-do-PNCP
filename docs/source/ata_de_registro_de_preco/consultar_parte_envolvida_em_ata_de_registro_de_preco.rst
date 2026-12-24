@@ -184,4 +184,38 @@ Dados de retorno
      - :destaque-amarelo-claro:`nomeMunicipio`
      - :destaque-amarelo-claro:`Texto`
      - :destaque-amarelo-claro:`Nome do Município`
+   * - :destaque-lilas-claro:`5`
+     - :destaque-lilas-claro:`orgaoSucedido`
+     - 
+     - 	 
+   * - :destaque-lilas-claro:`5.1`
+     - :destaque-lilas-claro:`cnpj`
+     - :destaque-lilas-claro:`String`
+     - :destaque-lilas-claro:`CNPJ do órgão sucedido`
+   * - :destaque-lilas-claro:`5.2`
+     - :destaque-lilas-claro:`esferaId`
+     - :destaque-lilas-claro:`String`
+     - :destaque-lilas-claro:`Esfera do órgão sucedido`
+   * - :destaque-lilas-claro:`5.3`
+     - :destaque-lilas-claro:`poderId`
+     - :destaque-lilas-claro:`String`
+     - :destaque-lilas-claro:`Poder do órgão sucedido`	
+   * - :destaque-lilas-claro:`5.4`
+     - :destaque-lilas-claro:`nome`
+     - :destaque-lilas-claro:`String`
+     - :destaque-lilas-claro:`Razão social do órgão sucedido`
+   * - :destaque-lilas-claro:`6`
+     - :destaque-lilas-claro:`unidadeOrgaoSucedido`
+     - 
+     - 	 
+   * - :destaque-lilas-claro:`6.1`
+     - :destaque-lilas-claro:`codigo`
+     - :destaque-lilas-claro:`String`
+     - :destaque-lilas-claro:`Código da unidade compradora sucedida`
+   * - :destaque-lilas-claro:`6.2`
+     - :destaque-lilas-claro:`nomeUnidade`
+     - :destaque-lilas-claro:`String`
+     - :destaque-lilas-claro:`Nome da unidade compradora sucedida`
+   * - :destaque-lilas-claro:`6.3`
+	 
 \
