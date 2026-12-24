@@ -27,3 +27,4 @@ Os Serviços de Ata de Registro de Preços têm como objetivo gerenciar o ciclo 
    baixar_arquivo_documento_de_ata_de_registro_de_preco
    consultar_quantidade_de_documentos_de_ata_de_registro_de_precos
    baixar_arquivo_documento_excluido_de_ata_de_registro_de_preco
+   retificar_parcialmente_parte_envolvida_em_ata_de_registro_de_preco
