@@ -42,11 +42,11 @@ roles.register_local_role('destaque-verde-claro', destaque_verde_claro_role)
 
 #-- Versão principal / Funcional
 #-- Menu seletor de versões (flyout menu), URL e título lateral.
-version = 'v. 2.6'
+version = 'v. 2.7'
 
 #-- Edição exata da build
 #-- Rodapé da página, capa do PDF gerado e notas de copyright.
-release = 'v. 2.6'
+release = 'v. 2.7'
 
 rst_epilog = f"""
 .. |versao| replace:: {version}
