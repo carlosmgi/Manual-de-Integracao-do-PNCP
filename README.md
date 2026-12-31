@@ -8,4 +8,3 @@ As adequações previstas contemplam um mecanismo de atualização do CNPJ para 
   * Contratações;
   * Atas de Registro de Preços (ARP); e
   * Contratos e Empenhos.
-
